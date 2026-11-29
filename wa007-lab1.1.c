@@ -30,6 +30,7 @@ int main()
             display();
             break;
         case 4:
+            printf("1WA25CS007!");
             exit(0);
         default:
             printf("Error! Wrong choice...\nRetry...");
@@ -66,14 +67,13 @@ void pop()
 
 void display()
 {
-    if(top==-1){
+    if (top == -1) {
         printf("Error! Stack is empty. Can't display.");
     }
-    else{
+    else {
         printf("Display stack (Top to Bottom): \n");
-        for (int i=MAX-1;i>-1;i--)
-        {
-            printf("%d\n",stack[i]);
+        for (int i = top; i >= 0; i--) {
+            printf("%d\n", stack[i]);
         }
     }
 }
