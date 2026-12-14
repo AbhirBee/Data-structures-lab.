@@ -100,7 +100,7 @@ int main()
     }
 
     initialize();
-    printf("WA007")
+    printf("WA007");
 
     while(1)
     {
