@@ -5,7 +5,6 @@
 int HT[MAX];
 int m;
 
-// Function to initialize the hash table
 void initialize()
 {
     int i;
@@ -16,7 +15,6 @@ void initialize()
     }
 }
 
-// Function to insert employee key using linear probing
 void insert()
 {
     int key, index, i;
@@ -24,10 +22,7 @@ void insert()
     printf("Enter the 4-digit Employee Key: ");
     scanf("%d", &key);
 
-    // Calculate hash address using remainder method
     index = key % m;
-
-    // Linear probing to resolve collision
     for(i = 0; i < m; i++)
     {
         int address = (index + i) % m;
@@ -45,7 +40,6 @@ void insert()
     printf("Hash Table is Full! Insertion not possible.\n");
 }
 
-// Function to search for an employee key
 void search()
 {
     int key, index, i;
@@ -66,7 +60,6 @@ void search()
             return;
         }
 
-        // Stop if an empty location is encountered
         if(HT[address] == -1)
         {
             break;
@@ -75,8 +68,6 @@ void search()
 
     printf("Employee key not found!\n");
 }
-
-// Function to display the hash table
 void display()
 {
     int i;
